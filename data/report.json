@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T22:18:00.591374+00:00",
+  "generated_at": "2026-11-29T15:19:49.228059+00:00",
   "macro": {
-    "usd_try": 50.7747,
-    "eur_try": 55.5765,
-    "gold_usd": 3639.6,
+    "usd_try": 50.7938,
+    "eur_try": 55.5974,
+    "gold_usd": 3668.5,
     "sp500": 728.32,
     "sp500_change_pct": 1.6213,
     "bist100": 10977.01,
@@ -19467,7 +19467,7 @@
       "turnover": 192362695,
       "next_earnings": {
         "date": "2026-12-09",
-        "days": 11
+        "days": 10
       },
       "news": {
         "adjustment": 0,
