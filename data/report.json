@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:19:49.228059+00:00",
+  "generated_at": "2026-11-29T18:26:42.912040+00:00",
   "macro": {
     "usd_try": 50.7938,
     "eur_try": 55.5974,
@@ -7,7 +7,7 @@
     "sp500": 728.32,
     "sp500_change_pct": 1.6213,
     "bist100": 10977.01,
-    "bist100_change_pct": 2.1772,
+    "bist100_change_pct": 2.1773,
     "tr_interest_rate": 46.0
   },
   "stocks": [
