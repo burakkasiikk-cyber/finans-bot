@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T03:21:51.424890+00:00",
+  "generated_at": "2026-12-01T06:17:12.039338+00:00",
   "macro": {
     "usd_try": 50.8378,
     "eur_try": 55.3608,
-    "gold_usd": 3644.2,
+    "gold_usd": 3651.3,
     "sp500": 732.92,
     "sp500_change_pct": 0.6316,
     "bist100": 10944.88,
@@ -756,7 +756,7 @@
         "count": 1
       },
       "prev": {
-        "score": 78,
+        "score": 81,
         "verdict_key": "hold"
       },
       "rel_strength": 22.7,
@@ -1572,7 +1572,7 @@
         "count": 0
       },
       "prev": {
-        "score": 71,
+        "score": 74,
         "verdict_key": "hold"
       },
       "rel_strength": 23.9,
@@ -2389,7 +2389,7 @@
         "count": 0
       },
       "prev": {
-        "score": 67,
+        "score": 70,
         "verdict_key": "hold"
       },
       "rel_strength": 9.3,
@@ -3206,7 +3206,7 @@
         "count": 0
       },
       "prev": {
-        "score": 67,
+        "score": 68,
         "verdict_key": "hold"
       },
       "rel_strength": 1.8,
@@ -4023,7 +4023,7 @@
         "count": 0
       },
       "prev": {
-        "score": 64,
+        "score": 67,
         "verdict_key": "hold"
       },
       "rel_strength": 11.4,
@@ -4840,7 +4840,7 @@
         "count": 1
       },
       "prev": {
-        "score": 62,
+        "score": 65,
         "verdict_key": "hold"
       },
       "rel_strength": 7.3,
@@ -5652,7 +5652,7 @@
         "count": 0
       },
       "prev": {
-        "score": 62,
+        "score": 65,
         "verdict_key": "hold"
       },
       "rel_strength": 30.0,
@@ -6468,7 +6468,7 @@
         "count": 0
       },
       "prev": {
-        "score": 51,
+        "score": 54,
         "verdict_key": "hold"
       },
       "rel_strength": 8.3,
@@ -7281,7 +7281,7 @@
         "count": 0
       },
       "prev": {
-        "score": 49,
+        "score": 52,
         "verdict_key": "hold"
       },
       "rel_strength": 57.7,
@@ -8094,7 +8094,7 @@
         "count": 2
       },
       "prev": {
-        "score": 51,
+        "score": 52,
         "verdict_key": "hold"
       },
       "rel_strength": 1.7,
@@ -8907,7 +8907,7 @@
         "count": 0
       },
       "prev": {
-        "score": 51,
+        "score": 52,
         "verdict_key": "hold"
       },
       "rel_strength": -3.0,
@@ -9720,7 +9720,7 @@
         "count": 0
       },
       "prev": {
-        "score": 48,
+        "score": 51,
         "verdict_key": "hold"
       },
       "rel_strength": 1.4,
@@ -10533,7 +10533,7 @@
         "count": 0
       },
       "prev": {
-        "score": 48,
+        "score": 49,
         "verdict_key": "hold"
       },
       "rel_strength": -0.1,
@@ -11346,7 +11346,7 @@
         "count": 0
       },
       "prev": {
-        "score": 46,
+        "score": 47,
         "verdict_key": "hold"
       },
       "rel_strength": -6.9,
@@ -12159,7 +12159,7 @@
         "count": 0
       },
       "prev": {
-        "score": 46,
+        "score": 47,
         "verdict_key": "hold"
       },
       "rel_strength": -0.4,
@@ -12972,8 +12972,8 @@
         "count": 0
       },
       "prev": {
-        "score": 44,
-        "verdict_key": "sell"
+        "score": 47,
+        "verdict_key": "hold"
       },
       "rel_strength": -10.2,
       "rel_adj": -3,
@@ -13785,8 +13785,8 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -4.0,
       "rel_adj": -1,
@@ -14598,8 +14598,8 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -9.9,
       "rel_adj": -3,
@@ -15411,8 +15411,8 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -4.4,
       "rel_adj": -1,
@@ -16224,8 +16224,8 @@
         "count": 3
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -16.2,
       "rel_adj": -3,
@@ -17037,8 +17037,8 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -11.2,
       "rel_adj": -3,
@@ -17850,8 +17850,8 @@
         "count": 2
       },
       "prev": {
-        "score": 44,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -6.2,
       "rel_adj": -3,
@@ -18663,8 +18663,8 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -10.9,
       "rel_adj": -3,
@@ -19476,8 +19476,8 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -3.4,
       "rel_adj": -1,
@@ -20289,8 +20289,8 @@
         "count": 0
       },
       "prev": {
-        "score": 44,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -7.9,
       "rel_adj": -3,
@@ -21102,8 +21102,8 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": 1.5,
       "rel_adj": 1,
@@ -21915,8 +21915,8 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -9.1,
       "rel_adj": -3,
@@ -22728,8 +22728,8 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": 11.8,
       "rel_adj": 3,
@@ -23541,7 +23541,7 @@
         "count": 0
       },
       "prev": {
-        "score": 41,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": -14.4,
@@ -24354,7 +24354,7 @@
         "count": 0
       },
       "prev": {
-        "score": 41,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": -17.7,
@@ -25167,7 +25167,7 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": 3.7,
@@ -25983,7 +25983,7 @@
         "count": 2
       },
       "prev": {
-        "score": 43,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": -7.4,
@@ -26796,7 +26796,7 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": 2.6,
@@ -27609,7 +27609,7 @@
         "count": 0
       },
       "prev": {
-        "score": 41,
+        "score": 44,
         "verdict_key": "sell"
       },
       "rel_strength": -12.2,
@@ -28422,7 +28422,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -4.3,
@@ -29235,7 +29235,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -2.7,
@@ -30048,7 +30048,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -8.8,
@@ -30861,7 +30861,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -3.7,
@@ -31674,7 +31674,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -8.0,
@@ -32487,7 +32487,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -26.3,
@@ -33300,7 +33300,7 @@
         "count": 1
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -18.1,
@@ -34113,7 +34113,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -29.7,
@@ -34926,7 +34926,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -12.6,
@@ -35739,7 +35739,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -5.5,
@@ -36552,7 +36552,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -5.8,
@@ -37365,7 +37365,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -1.7,
@@ -38178,7 +38178,7 @@
         "count": 4
       },
       "prev": {
-        "score": 41,
+        "score": 42,
         "verdict_key": "sell"
       },
       "rel_strength": -6.5,
@@ -38991,7 +38991,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 42,
         "verdict_key": "sell"
       },
       "rel_strength": -12.7,
@@ -39804,7 +39804,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 42,
         "verdict_key": "sell"
       },
       "rel_strength": -5.0,
@@ -40617,7 +40617,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -12.0,
@@ -41430,7 +41430,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": 4.6,
@@ -42243,7 +42243,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -10.2,
@@ -43056,7 +43056,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -10.9,
@@ -43869,7 +43869,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -31.0,
@@ -44682,7 +44682,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -9.4,
@@ -45495,7 +45495,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -7.0,
@@ -46308,7 +46308,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -13.7,
@@ -47121,7 +47121,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -1.7,
@@ -47934,7 +47934,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -5.3,
@@ -48747,7 +48747,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -4.7,
@@ -49560,7 +49560,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -1.9,
@@ -50373,7 +50373,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -13.1,
@@ -51186,7 +51186,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -0.1,
@@ -51999,7 +51999,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -2.8,
@@ -52812,7 +52812,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -5.8,
@@ -53625,7 +53625,7 @@
         "count": 1
       },
       "prev": {
-        "score": 34,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -8.7,
@@ -54438,7 +54438,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -3.7,
@@ -55251,7 +55251,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -4.8,
@@ -56064,7 +56064,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -1.8,
@@ -56877,7 +56877,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 36,
         "verdict_key": "sell"
       },
       "rel_strength": -2.3,
@@ -57690,7 +57690,7 @@
         "count": 9
       },
       "prev": {
-        "score": 32,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -3.6,
@@ -58503,7 +58503,7 @@
         "count": 1
       },
       "prev": {
-        "score": 32,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -4.7,
@@ -59316,7 +59316,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -7.6,
@@ -60129,7 +60129,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -6.6,
@@ -60942,8 +60942,8 @@
         "count": 0
       },
       "prev": {
-        "score": 29,
-        "verdict_key": "strong_sell"
+        "score": 32,
+        "verdict_key": "sell"
       },
       "rel_strength": -9.0,
       "rel_adj": -3,
@@ -61755,7 +61755,7 @@
         "count": 0
       },
       "prev": {
-        "score": 30,
+        "score": 31,
         "verdict_key": "strong_sell"
       },
       "rel_strength": -6.0,
@@ -62568,7 +62568,7 @@
         "count": 0
       },
       "prev": {
-        "score": 29,
+        "score": 30,
         "verdict_key": "strong_sell"
       },
       "rel_strength": -7.0,
