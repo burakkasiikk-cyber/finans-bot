@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T03:00:16.019351+00:00",
+  "generated_at": "2026-12-11T06:17:38.186510+00:00",
   "macro": {
     "usd_try": 51.1824,
     "eur_try": 55.3144,
-    "gold_usd": 3667.6,
+    "gold_usd": 3675.9,
     "sp500": 703.5,
     "sp500_change_pct": -2.932,
     "bist100": 10839.46,
@@ -8087,7 +8087,7 @@
         "count": 0
       },
       "prev": {
-        "score": 48,
+        "score": 46,
         "verdict_key": "hold"
       },
       "rel_strength": 5.0,
@@ -16214,7 +16214,7 @@
         "count": 0
       },
       "prev": {
-        "score": 44,
+        "score": 42,
         "verdict_key": "sell"
       },
       "rel_strength": 5.0,
@@ -18653,7 +18653,7 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -0.1,
@@ -60116,7 +60116,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 33,
         "verdict_key": "sell"
       },
       "rel_strength": -0.1,
@@ -62555,7 +62555,7 @@
         "count": 1
       },
       "prev": {
-        "score": 29,
+        "score": 27,
         "verdict_key": "strong_sell"
       },
       "rel_strength": -5.2,
