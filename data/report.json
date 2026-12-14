@@ -15,8 +15,8 @@
       "symbol": "TAVHL",
       "name": "TAV Havalimanlari Holding A.S.",
       "exchange": "BIST",
-      "price": 291.25,
-      "change_pct": 3.1,
+      "price": 286.0,
+      "change_pct": 1.24,
       "price_history": [
         {
           "t": 1786050000,
@@ -832,8 +832,8 @@
       "symbol": "THYAO",
       "name": "Türk Hava Yollari Anonim Ortakligi",
       "exchange": "BIST",
-      "price": 334.0,
-      "change_pct": 6.37,
+      "price": 332.75,
+      "change_pct": 5.97,
       "price_history": [
         {
           "t": 1786050000,
@@ -1648,8 +1648,8 @@
       "symbol": "TOASO",
       "name": "Tofas Türk Otomobil Fabrikasi Anonim Sirketi",
       "exchange": "BIST",
-      "price": 272.25,
-      "change_pct": -1.36,
+      "price": 269.25,
+      "change_pct": -2.45,
       "price_history": [
         {
           "t": 1786050000,
@@ -2375,7 +2375,7 @@
       "backtest": {
         "n": 10,
         "win_rate": 30,
-        "avg_ret": -2.5,
+        "avg_ret": -2.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -2460,8 +2460,8 @@
       "symbol": "GARAN",
       "name": "Turkiye Garanti Bankasi A.S.",
       "exchange": "BIST",
-      "price": 138.8,
-      "change_pct": 1.09,
+      "price": 137.8,
+      "change_pct": 0.36,
       "price_history": [
         {
           "t": 1786050000,
@@ -3187,7 +3187,7 @@
       "backtest": {
         "n": 13,
         "win_rate": 23,
-        "avg_ret": -3.6,
+        "avg_ret": -3.4,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -3273,8 +3273,8 @@
       "symbol": "PGSUS",
       "name": "Pegasus Hava Tasimaciligi Anonim Sirketi",
       "exchange": "BIST",
-      "price": 158.9,
-      "change_pct": 6.36,
+      "price": 159.2,
+      "change_pct": 6.56,
       "price_history": [
         {
           "t": 1786050000,
@@ -4085,8 +4085,8 @@
       "symbol": "BIMAS",
       "name": "BIM Birlesik Magazalar A.S.",
       "exchange": "BIST",
-      "price": 375.75,
-      "change_pct": -0.07,
+      "price": 388.0,
+      "change_pct": 3.19,
       "price_history": [
         {
           "t": 1786050000,
@@ -4812,7 +4812,7 @@
       "backtest": {
         "n": 12,
         "win_rate": 42,
-        "avg_ret": -0.7,
+        "avg_ret": -0.4,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -4897,8 +4897,8 @@
       "symbol": "CIMSA",
       "name": "Çimsa Çimento Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 39.38,
-      "change_pct": -1.8,
+      "price": 40.22,
+      "change_pct": 0.3,
       "price_history": [
         {
           "t": 1786050000,
@@ -5624,7 +5624,7 @@
       "backtest": {
         "n": 6,
         "win_rate": 33,
-        "avg_ret": -4.3,
+        "avg_ret": -3.9,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -5710,8 +5710,8 @@
       "symbol": "ASELS",
       "name": "ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi",
       "exchange": "BIST",
-      "price": 349.0,
-      "change_pct": -0.29,
+      "price": 354.5,
+      "change_pct": 1.29,
       "price_history": [
         {
           "t": 1786050000,
@@ -6436,8 +6436,8 @@
       ],
       "backtest": {
         "n": 10,
-        "win_rate": 50,
-        "avg_ret": 0.4,
+        "win_rate": 60,
+        "avg_ret": 0.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -6522,8 +6522,8 @@
       "symbol": "ECILC",
       "name": "EIS Eczacibasi Ilaç, Sinai ve Finansal Yatirimlar Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 46.02,
-      "change_pct": -1.03,
+      "price": 46.6,
+      "change_pct": 0.22,
       "price_history": [
         {
           "t": 1786050000,
@@ -7247,9 +7247,9 @@
         }
       ],
       "backtest": {
-        "n": 4,
+        "n": 3,
         "win_rate": 0,
-        "avg_ret": -7.4,
+        "avg_ret": -6.2,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -7335,8 +7335,8 @@
       "symbol": "ISDMR",
       "name": "Iskenderun Demir ve Çelik A.S.",
       "exchange": "BIST",
-      "price": 51.45,
-      "change_pct": 0.68,
+      "price": 51.3,
+      "change_pct": 0.39,
       "price_history": [
         {
           "t": 1786050000,
@@ -8062,7 +8062,7 @@
       "backtest": {
         "n": 11,
         "win_rate": 45,
-        "avg_ret": 3.1,
+        "avg_ret": 3.3,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -8960,8 +8960,8 @@
       "symbol": "RYSAS",
       "name": "Reysas Tasimacilik ve Lojistik Ticaret A.S.",
       "exchange": "BIST",
-      "price": 22.72,
-      "change_pct": 2.34,
+      "price": 23.92,
+      "change_pct": 7.75,
       "price_history": [
         {
           "t": 1786050000,
@@ -9773,8 +9773,8 @@
       "symbol": "AKBNK",
       "name": "Akbank T.A.S.",
       "exchange": "BIST",
-      "price": 56.65,
-      "change_pct": 0.71,
+      "price": 56.05,
+      "change_pct": -0.36,
       "price_history": [
         {
           "t": 1786050000,
@@ -10586,8 +10586,8 @@
       "symbol": "TUPRS",
       "name": "Türkiye Petrol Rafinerileri A.S.",
       "exchange": "BIST",
-      "price": 317.5,
-      "change_pct": -4.44,
+      "price": 323.25,
+      "change_pct": -2.71,
       "price_history": [
         {
           "t": 1786050000,
@@ -11311,9 +11311,9 @@
         }
       ],
       "backtest": {
-        "n": 11,
-        "win_rate": 73,
-        "avg_ret": 5.7,
+        "n": 10,
+        "win_rate": 70,
+        "avg_ret": 6.3,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -11399,8 +11399,8 @@
       "symbol": "ISGYO",
       "name": "Is Gayrimenkul Yatirim Ortakligi A.S.",
       "exchange": "BIST",
-      "price": 15.69,
-      "change_pct": 1.1,
+      "price": 16.04,
+      "change_pct": 3.35,
       "price_history": [
         {
           "t": 1786050000,
@@ -12212,8 +12212,8 @@
       "symbol": "YKBNK",
       "name": "Yapi ve Kredi Bankasi A.S.",
       "exchange": "BIST",
-      "price": 31.4,
-      "change_pct": -0.32,
+      "price": 31.22,
+      "change_pct": -0.89,
       "price_history": [
         {
           "t": 1786050000,
@@ -12939,7 +12939,7 @@
       "backtest": {
         "n": 13,
         "win_rate": 38,
-        "avg_ret": -3.9,
+        "avg_ret": -3.8,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -13025,8 +13025,8 @@
       "symbol": "CCOLA",
       "name": "Coca-Cola Içecek Anonim Sirketi",
       "exchange": "BIST",
-      "price": 77.1,
-      "change_pct": -1.91,
+      "price": 80.8,
+      "change_pct": 2.8,
       "price_history": [
         {
           "t": 1786050000,
@@ -13837,8 +13837,8 @@
       "symbol": "EREGL",
       "name": "Eregli Demir ve Çelik Fabrikalari T.A.S.",
       "exchange": "BIST",
-      "price": 30.22,
-      "change_pct": -2.14,
+      "price": 30.18,
+      "change_pct": -2.27,
       "price_history": [
         {
           "t": 1786050000,
@@ -14564,7 +14564,7 @@
       "backtest": {
         "n": 8,
         "win_rate": 75,
-        "avg_ret": 4.7,
+        "avg_ret": 4.4,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -14650,8 +14650,8 @@
       "symbol": "EKGYO",
       "name": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S.",
       "exchange": "BIST",
-      "price": 15.2,
-      "change_pct": 1.6,
+      "price": 15.21,
+      "change_pct": 1.67,
       "price_history": [
         {
           "t": 1786050000,
@@ -15375,9 +15375,9 @@
         }
       ],
       "backtest": {
-        "n": 7,
-        "win_rate": 29,
-        "avg_ret": -5.8,
+        "n": 6,
+        "win_rate": 33,
+        "avg_ret": -4.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -15463,8 +15463,8 @@
       "symbol": "AKGRT",
       "name": "Aksigorta A.S.",
       "exchange": "BIST",
-      "price": 4.08,
-      "change_pct": -6.85,
+      "price": 4.04,
+      "change_pct": -7.76,
       "price_history": [
         {
           "t": 1786050000,
@@ -16276,8 +16276,8 @@
       "symbol": "ALBRK",
       "name": "Albaraka Türk Katilim Bankasi A.S.",
       "exchange": "BIST",
-      "price": 7.0,
-      "change_pct": 0.14,
+      "price": 7.04,
+      "change_pct": 0.72,
       "price_history": [
         {
           "t": 1786050000,
@@ -17003,7 +17003,7 @@
       "backtest": {
         "n": 10,
         "win_rate": 30,
-        "avg_ret": -2.5,
+        "avg_ret": -2.7,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -17089,8 +17089,8 @@
       "symbol": "GUBRF",
       "name": "Gübre Fabrikalari Türk Anonim Sirketi",
       "exchange": "BIST",
-      "price": 277.5,
-      "change_pct": -1.42,
+      "price": 270.5,
+      "change_pct": -3.91,
       "price_history": [
         {
           "t": 1786050000,
@@ -17816,7 +17816,7 @@
       "backtest": {
         "n": 6,
         "win_rate": 33,
-        "avg_ret": -3.5,
+        "avg_ret": -3.4,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -17901,8 +17901,8 @@
       "symbol": "BIZIM",
       "name": "Bizim Toptan Satis Magazalari A.S.",
       "exchange": "BIST",
-      "price": 12.78,
-      "change_pct": -0.62,
+      "price": 12.83,
+      "change_pct": -0.23,
       "price_history": [
         {
           "t": 1786050000,
@@ -18714,8 +18714,8 @@
       "symbol": "SOKM",
       "name": "Sok Marketler Ticaret A.S.",
       "exchange": "BIST",
-      "price": 34.98,
-      "change_pct": -0.23,
+      "price": 36.32,
+      "change_pct": 3.59,
       "price_history": [
         {
           "t": 1786050000,
@@ -19441,7 +19441,7 @@
       "backtest": {
         "n": 9,
         "win_rate": 44,
-        "avg_ret": -1.9,
+        "avg_ret": -2.2,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -19527,8 +19527,8 @@
       "symbol": "ULKER",
       "name": "Ülker Bisküvi Sanayi A.S.",
       "exchange": "BIST",
-      "price": 58.25,
-      "change_pct": -4.19,
+      "price": 58.85,
+      "change_pct": -3.21,
       "price_history": [
         {
           "t": 1786050000,
@@ -20340,8 +20340,8 @@
       "symbol": "AEFES",
       "name": "Anadolu Efes Biracilik ve Malt Sanayii Anonim Sirketi",
       "exchange": "BIST",
-      "price": 15.22,
-      "change_pct": -2.0,
+      "price": 15.43,
+      "change_pct": -0.64,
       "price_history": [
         {
           "t": 1786050000,
@@ -21065,9 +21065,9 @@
         }
       ],
       "backtest": {
-        "n": 9,
-        "win_rate": 33,
-        "avg_ret": -2.0,
+        "n": 8,
+        "win_rate": 38,
+        "avg_ret": -0.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -21153,8 +21153,8 @@
       "symbol": "HURGZ",
       "name": "Hürriyet Gazetecilik ve Matbaacilik A.S.",
       "exchange": "BIST",
-      "price": 3.06,
-      "change_pct": -0.97,
+      "price": 3.14,
+      "change_pct": 1.62,
       "price_history": [
         {
           "t": 1786050000,
@@ -22779,8 +22779,8 @@
       "symbol": "PETKM",
       "name": "Petkim Petrokimya Holding Anonim Sirketi",
       "exchange": "BIST",
-      "price": 14.27,
-      "change_pct": -2.66,
+      "price": 14.31,
+      "change_pct": -2.39,
       "price_history": [
         {
           "t": 1786050000,
@@ -23592,8 +23592,8 @@
       "symbol": "BRSAN",
       "name": "Borusan Birlesik Boru Fabrikalari Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 652.0,
-      "change_pct": -0.91,
+      "price": 667.5,
+      "change_pct": 1.44,
       "price_history": [
         {
           "t": 1786050000,
@@ -24319,7 +24319,7 @@
       "backtest": {
         "n": 12,
         "win_rate": 25,
-        "avg_ret": -4.6,
+        "avg_ret": -4.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -24404,8 +24404,8 @@
       "symbol": "BSOKE",
       "name": "Batisöke Söke Çimento Sanayii T.A.S.",
       "exchange": "BIST",
-      "price": 4.97,
-      "change_pct": -0.2,
+      "price": 5.46,
+      "change_pct": 9.64,
       "price_history": [
         {
           "t": 1786050000,
@@ -25131,7 +25131,7 @@
       "backtest": {
         "n": 10,
         "win_rate": 50,
-        "avg_ret": -1.3,
+        "avg_ret": -1.4,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -25217,8 +25217,8 @@
       "symbol": "TCELL",
       "name": "Turkcell Iletisim Hizmetleri A.S.",
       "exchange": "BIST",
-      "price": 77.85,
-      "change_pct": -1.33,
+      "price": 79.6,
+      "change_pct": 0.89,
       "price_history": [
         {
           "t": 1786050000,
@@ -25944,7 +25944,7 @@
       "backtest": {
         "n": 7,
         "win_rate": 14,
-        "avg_ret": -6.2,
+        "avg_ret": -5.6,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -26030,8 +26030,8 @@
       "symbol": "FROTO",
       "name": "Ford Otomotiv Sanayi A.S.",
       "exchange": "BIST",
-      "price": 60.65,
-      "change_pct": -2.96,
+      "price": 60.8,
+      "change_pct": -2.72,
       "price_history": [
         {
           "t": 1786050000,
@@ -26755,9 +26755,9 @@
         }
       ],
       "backtest": {
-        "n": 5,
+        "n": 4,
         "win_rate": 0,
-        "avg_ret": -7.8,
+        "avg_ret": -7.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -26843,8 +26843,8 @@
       "symbol": "REEDR",
       "name": "Reeder Teknoloji Sanayi ve Ticaret Anonim Sirketi",
       "exchange": "BIST",
-      "price": 2.04,
-      "change_pct": -1.92,
+      "price": 2.08,
+      "change_pct": 0.0,
       "price_history": [
         {
           "t": 1786050000,
@@ -27656,8 +27656,8 @@
       "symbol": "SAHOL",
       "name": "Haci Ömer Sabanci Holding A.S.",
       "exchange": "BIST",
-      "price": 73.35,
-      "change_pct": -0.95,
+      "price": 73.6,
+      "change_pct": -0.61,
       "price_history": [
         {
           "t": 1786050000,
@@ -28469,8 +28469,8 @@
       "symbol": "ENKAI",
       "name": "Enka Insaat ve Sanayi A.S.",
       "exchange": "BIST",
-      "price": 74.75,
-      "change_pct": -4.66,
+      "price": 75.0,
+      "change_pct": -4.34,
       "price_history": [
         {
           "t": 1786050000,
@@ -29196,7 +29196,7 @@
       "backtest": {
         "n": 6,
         "win_rate": 33,
-        "avg_ret": -0.3,
+        "avg_ret": 0.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -29282,8 +29282,8 @@
       "symbol": "DOAS",
       "name": "Dogus Otomotiv Servis ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 105.1,
-      "change_pct": -2.41,
+      "price": 107.5,
+      "change_pct": -0.19,
       "price_history": [
         {
           "t": 1786050000,
@@ -30095,8 +30095,8 @@
       "symbol": "KONTR",
       "name": "Kontrolmatik Teknoloji Enerji Ve Muhendislik Anonim Sirketi",
       "exchange": "BIST",
-      "price": 1.73,
-      "change_pct": 2.98,
+      "price": 1.9,
+      "change_pct": 13.1,
       "price_history": [
         {
           "t": 1786050000,
@@ -30908,8 +30908,8 @@
       "symbol": "MAVI",
       "name": "Mavi Giyim Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 27.02,
-      "change_pct": -2.6,
+      "price": 27.74,
+      "change_pct": 0.0,
       "price_history": [
         {
           "t": 1786050000,
@@ -31721,8 +31721,8 @@
       "symbol": "AKSEN",
       "name": "Aksa Enerji Üretim A.S.",
       "exchange": "BIST",
-      "price": 63.1,
-      "change_pct": -0.16,
+      "price": 61.4,
+      "change_pct": -2.85,
       "price_history": [
         {
           "t": 1786050000,
@@ -33261,7 +33261,7 @@
       "backtest": {
         "n": 4,
         "win_rate": 25,
-        "avg_ret": -9.5,
+        "avg_ret": -9.8,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -33347,8 +33347,8 @@
       "symbol": "TSPOR",
       "name": "Trabzonspor Sportif Yatirim ve Futbol Isletmeciligi Ticaret A.S.",
       "exchange": "BIST",
-      "price": 0.73,
-      "change_pct": -2.67,
+      "price": 0.7,
+      "change_pct": -6.67,
       "price_history": [
         {
           "t": 1786050000,
@@ -34159,8 +34159,8 @@
       "symbol": "ISCTR",
       "name": "Türkiye Is Bankasi A.S.",
       "exchange": "BIST",
-      "price": 11.23,
-      "change_pct": -0.09,
+      "price": 11.28,
+      "change_pct": 0.36,
       "price_history": [
         {
           "t": 1786050000,
@@ -34886,7 +34886,7 @@
       "backtest": {
         "n": 7,
         "win_rate": 14,
-        "avg_ret": -3.7,
+        "avg_ret": -3.6,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -34972,8 +34972,8 @@
       "symbol": "NETAS",
       "name": "Netas Telekomünikasyon A.S.",
       "exchange": "BIST",
-      "price": 41.4,
-      "change_pct": -1.94,
+      "price": 42.38,
+      "change_pct": 0.38,
       "price_history": [
         {
           "t": 1786050000,
@@ -35785,8 +35785,8 @@
       "symbol": "OTKAR",
       "name": "Otokar Otomotiv ve Savunma Sanayi A.S.",
       "exchange": "BIST",
-      "price": 292.0,
-      "change_pct": -0.76,
+      "price": 297.5,
+      "change_pct": 1.1,
       "price_history": [
         {
           "t": 1786050000,
@@ -36598,8 +36598,8 @@
       "symbol": "NTHOL",
       "name": "Net Holding A.S.",
       "exchange": "BIST",
-      "price": 28.98,
-      "change_pct": -0.41,
+      "price": 30.3,
+      "change_pct": 4.12,
       "price_history": [
         {
           "t": 1786050000,
@@ -37323,9 +37323,9 @@
         }
       ],
       "backtest": {
-        "n": 7,
-        "win_rate": 43,
-        "avg_ret": -1.5,
+        "n": 6,
+        "win_rate": 50,
+        "avg_ret": 0.3,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -37411,8 +37411,8 @@
       "symbol": "VAKBN",
       "name": "Türkiye Vakiflar Bankasi Türk Anonim Ortakligi",
       "exchange": "BIST",
-      "price": 28.64,
-      "change_pct": -0.28,
+      "price": 28.34,
+      "change_pct": -1.32,
       "price_history": [
         {
           "t": 1786050000,
@@ -38224,8 +38224,8 @@
       "symbol": "KRDMD",
       "name": "Kardemir Karabük Demir Çelik Sanayi Ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 35.16,
-      "change_pct": -0.11,
+      "price": 35.9,
+      "change_pct": 1.99,
       "price_history": [
         {
           "t": 1786050000,
@@ -39037,8 +39037,8 @@
       "symbol": "MGROS",
       "name": "Migros Ticaret A.S.",
       "exchange": "BIST",
-      "price": 402.75,
-      "change_pct": 0.12,
+      "price": 415.5,
+      "change_pct": 3.29,
       "price_history": [
         {
           "t": 1786050000,
@@ -39764,7 +39764,7 @@
       "backtest": {
         "n": 7,
         "win_rate": 29,
-        "avg_ret": -3.4,
+        "avg_ret": -2.7,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -39850,8 +39850,8 @@
       "symbol": "TURSG",
       "name": "Türkiye Sigorta A.S.",
       "exchange": "BIST",
-      "price": 2.7,
-      "change_pct": -2.88,
+      "price": 2.63,
+      "change_pct": -5.4,
       "price_history": [
         {
           "t": 1786050000,
@@ -40577,7 +40577,7 @@
       "backtest": {
         "n": 9,
         "win_rate": 33,
-        "avg_ret": -2.0,
+        "avg_ret": -1.9,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -40663,8 +40663,8 @@
       "symbol": "KCHOL",
       "name": "Koç Holding A.S.",
       "exchange": "BIST",
-      "price": 178.6,
-      "change_pct": -2.51,
+      "price": 179.3,
+      "change_pct": -2.13,
       "price_history": [
         {
           "t": 1786050000,
@@ -41388,9 +41388,9 @@
         }
       ],
       "backtest": {
-        "n": 11,
-        "win_rate": 36,
-        "avg_ret": -2.7,
+        "n": 10,
+        "win_rate": 40,
+        "avg_ret": -1.7,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -41476,8 +41476,8 @@
       "symbol": "TTKOM",
       "name": "Türk Telekomünikasyon Anonim Sirketi",
       "exchange": "BIST",
-      "price": 40.86,
-      "change_pct": -2.25,
+      "price": 41.4,
+      "change_pct": -0.96,
       "price_history": [
         {
           "t": 1786050000,
@@ -42203,7 +42203,7 @@
       "backtest": {
         "n": 7,
         "win_rate": 29,
-        "avg_ret": -4.7,
+        "avg_ret": -4.2,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -42289,8 +42289,8 @@
       "symbol": "LOGO",
       "name": "Logo Yazilim Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 117.5,
-      "change_pct": -3.85,
+      "price": 116.7,
+      "change_pct": -4.5,
       "price_history": [
         {
           "t": 1786050000,
@@ -43102,8 +43102,8 @@
       "symbol": "ODAS",
       "name": "Odas Elektrik Üretim Sanayi Ticaret A.S.",
       "exchange": "BIST",
-      "price": 3.54,
-      "change_pct": -1.67,
+      "price": 3.56,
+      "change_pct": -1.11,
       "price_history": [
         {
           "t": 1786050000,
@@ -43828,8 +43828,8 @@
       ],
       "backtest": {
         "n": 10,
-        "win_rate": 40,
-        "avg_ret": 1.8,
+        "win_rate": 60,
+        "avg_ret": 2.1,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -43915,8 +43915,8 @@
       "symbol": "AYEN",
       "name": "Ayen Enerji A.S.",
       "exchange": "BIST",
-      "price": 20.82,
-      "change_pct": -2.8,
+      "price": 20.98,
+      "change_pct": -2.05,
       "price_history": [
         {
           "t": 1786050000,
@@ -44641,8 +44641,8 @@
       ],
       "backtest": {
         "n": 9,
-        "win_rate": 67,
-        "avg_ret": 2.5,
+        "win_rate": 44,
+        "avg_ret": 2.0,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -44728,8 +44728,8 @@
       "symbol": "ANHYT",
       "name": "Anadolu Hayat Emeklilik Anonim Sirketi",
       "exchange": "BIST",
-      "price": 76.0,
-      "change_pct": -2.56,
+      "price": 75.7,
+      "change_pct": -2.95,
       "price_history": [
         {
           "t": 1786050000,
@@ -45541,8 +45541,8 @@
       "symbol": "SISE",
       "name": "Türkiye Sise Ve Cam Fabrikalari A.S.",
       "exchange": "BIST",
-      "price": 29.38,
-      "change_pct": -2.78,
+      "price": 30.12,
+      "change_pct": -0.33,
       "price_history": [
         {
           "t": 1786050000,
@@ -46266,9 +46266,9 @@
         }
       ],
       "backtest": {
-        "n": 7,
-        "win_rate": 43,
-        "avg_ret": -2.7,
+        "n": 6,
+        "win_rate": 50,
+        "avg_ret": -0.9,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -46354,8 +46354,8 @@
       "symbol": "BJKAS",
       "name": "Besiktas Futbol Yatirimlari Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 0.97,
-      "change_pct": -3.96,
+      "price": 0.98,
+      "change_pct": -2.97,
       "price_history": [
         {
           "t": 1786050000,
@@ -47167,8 +47167,8 @@
       "symbol": "HALKB",
       "name": "Türkiye Halk Bankasi A.S.",
       "exchange": "BIST",
-      "price": 36.98,
-      "change_pct": 1.09,
+      "price": 37.18,
+      "change_pct": 1.64,
       "price_history": [
         {
           "t": 1786050000,
@@ -47894,7 +47894,7 @@
       "backtest": {
         "n": 8,
         "win_rate": 38,
-        "avg_ret": -1.4,
+        "avg_ret": -1.2,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -47980,8 +47980,8 @@
       "symbol": "SKBNK",
       "name": "Sekerbank T.A.S.",
       "exchange": "BIST",
-      "price": 2.99,
-      "change_pct": 2.05,
+      "price": 3.0,
+      "change_pct": 2.39,
       "price_history": [
         {
           "t": 1786050000,
@@ -48793,8 +48793,8 @@
       "symbol": "AGHOL",
       "name": "AG Anadolu Grubu Holding A.S.",
       "exchange": "BIST",
-      "price": 23.36,
-      "change_pct": -2.99,
+      "price": 24.2,
+      "change_pct": 0.5,
       "price_history": [
         {
           "t": 1786050000,
@@ -49518,9 +49518,9 @@
         }
       ],
       "backtest": {
-        "n": 11,
-        "win_rate": 27,
-        "avg_ret": -4.0,
+        "n": 10,
+        "win_rate": 30,
+        "avg_ret": -2.9,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -49606,8 +49606,8 @@
       "symbol": "DOHOL",
       "name": "Dogan Sirketler Grubu Holding A.S.",
       "exchange": "BIST",
-      "price": 14.63,
-      "change_pct": 1.25,
+      "price": 15.14,
+      "change_pct": 4.78,
       "price_history": [
         {
           "t": 1786050000,
@@ -50419,8 +50419,8 @@
       "symbol": "ECZYT",
       "name": "Eczacibasi Yatirim Holding Ortakligi A.S.",
       "exchange": "BIST",
-      "price": 142.4,
-      "change_pct": -0.77,
+      "price": 144.5,
+      "change_pct": 0.7,
       "price_history": [
         {
           "t": 1786050000,
@@ -51232,8 +51232,8 @@
       "symbol": "AKCNS",
       "name": "Akçansa Çimento Sanayi ve Ticaret Anonim Sirketi",
       "exchange": "BIST",
-      "price": 157.1,
-      "change_pct": -2.54,
+      "price": 156.3,
+      "change_pct": -3.04,
       "price_history": [
         {
           "t": 1786050000,
@@ -52045,8 +52045,8 @@
       "symbol": "CEMTS",
       "name": "Çemtas Çelik Makina Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 5.6,
-      "change_pct": -0.88,
+      "price": 5.72,
+      "change_pct": 1.24,
       "price_history": [
         {
           "t": 1786050000,
@@ -52858,8 +52858,8 @@
       "symbol": "ARCLK",
       "name": "Arçelik Anonim Sirketi",
       "exchange": "BIST",
-      "price": 59.0,
-      "change_pct": 0.0,
+      "price": 58.85,
+      "change_pct": -0.25,
       "price_history": [
         {
           "t": 1786050000,
@@ -53583,9 +53583,9 @@
         }
       ],
       "backtest": {
-        "n": 4,
+        "n": 3,
         "win_rate": 0,
-        "avg_ret": -5.5,
+        "avg_ret": -2.9,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -53671,8 +53671,8 @@
       "symbol": "AKFGY",
       "name": "Akfen Gayrimenkul Yatirim Ortakligi A.S.",
       "exchange": "BIST",
-      "price": 1.85,
-      "change_pct": -1.07,
+      "price": 1.86,
+      "change_pct": -0.53,
       "price_history": [
         {
           "t": 1786050000,
@@ -54398,7 +54398,7 @@
       "backtest": {
         "n": 9,
         "win_rate": 11,
-        "avg_ret": -5.3,
+        "avg_ret": -4.6,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -54484,8 +54484,8 @@
       "symbol": "INDES",
       "name": "Indeks Bilgisayar Sistemleri Mühendislik Sanayi ve Ticaret Anonim Sirketi",
       "exchange": "BIST",
-      "price": 7.88,
-      "change_pct": -2.84,
+      "price": 7.75,
+      "change_pct": -4.44,
       "price_history": [
         {
           "t": 1786050000,
@@ -55209,9 +55209,9 @@
         }
       ],
       "backtest": {
-        "n": 14,
-        "win_rate": 50,
-        "avg_ret": -2.1,
+        "n": 13,
+        "win_rate": 54,
+        "avg_ret": -1.3,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -55297,8 +55297,8 @@
       "symbol": "VESTL",
       "name": "Vestel Elektronik Sanayi ve Ticaret Anonim Sirketi",
       "exchange": "BIST",
-      "price": 11.88,
-      "change_pct": 0.0,
+      "price": 12.27,
+      "change_pct": 3.28,
       "price_history": [
         {
           "t": 1786050000,
@@ -56110,8 +56110,8 @@
       "symbol": "ALKIM",
       "name": "Alkim Alkali Kimya A.S.",
       "exchange": "BIST",
-      "price": 10.06,
-      "change_pct": -2.04,
+      "price": 10.47,
+      "change_pct": 1.95,
       "price_history": [
         {
           "t": 1786050000,
@@ -56923,8 +56923,8 @@
       "symbol": "KARSN",
       "name": "Karsan Otomotiv Sanayii ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 6.51,
-      "change_pct": 0.77,
+      "price": 6.52,
+      "change_pct": 0.93,
       "price_history": [
         {
           "t": 1786050000,
@@ -57650,7 +57650,7 @@
       "backtest": {
         "n": 8,
         "win_rate": 38,
-        "avg_ret": -1.2,
+        "avg_ret": -0.6,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -57736,8 +57736,8 @@
       "symbol": "GOLTS",
       "name": "Göltas Göller Bölgesi Cimento Sanayi ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 202.3,
-      "change_pct": -2.08,
+      "price": 203.7,
+      "change_pct": -1.4,
       "price_history": [
         {
           "t": 1786050000,
@@ -58549,8 +58549,8 @@
       "symbol": "TKFEN",
       "name": "Tekfen Holding Anonim Sirketi",
       "exchange": "BIST",
-      "price": 186.6,
-      "change_pct": 1.91,
+      "price": 187.0,
+      "change_pct": 2.13,
       "price_history": [
         {
           "t": 1786050000,
@@ -59274,9 +59274,9 @@
         }
       ],
       "backtest": {
-        "n": 11,
-        "win_rate": 45,
-        "avg_ret": 3.1,
+        "n": 10,
+        "win_rate": 50,
+        "avg_ret": 4.5,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -59362,8 +59362,8 @@
       "symbol": "DEVA",
       "name": "Deva Holding A.S.",
       "exchange": "BIST",
-      "price": 63.3,
-      "change_pct": -0.24,
+      "price": 64.5,
+      "change_pct": 1.65,
       "price_history": [
         {
           "t": 1786050000,
@@ -60087,9 +60087,9 @@
         }
       ],
       "backtest": {
-        "n": 8,
-        "win_rate": 50,
-        "avg_ret": 0.2,
+        "n": 7,
+        "win_rate": 57,
+        "avg_ret": 2.3,
         "horizon": 10
       },
       "liquidity": "ok",
@@ -60175,8 +60175,8 @@
       "symbol": "ALGYO",
       "name": "Alarko Gayrimenkul Yatirim Ortakligi A.S.",
       "exchange": "BIST",
-      "price": 2.41,
-      "change_pct": 2.55,
+      "price": 2.4,
+      "change_pct": 2.13,
       "price_history": [
         {
           "t": 1786050000,
@@ -60988,8 +60988,8 @@
       "symbol": "EGEEN",
       "name": "Ege Endüstri ve Ticaret A.S.",
       "exchange": "BIST",
-      "price": 4042.5,
-      "change_pct": 0.25,
+      "price": 4062.5,
+      "change_pct": 0.74,
       "price_history": [
         {
           "t": 1786050000,
@@ -61801,8 +61801,8 @@
       "symbol": "KLNMA",
       "name": "Türkiye Kalkinma ve Yatirim Bankasi A.S.",
       "exchange": "BIST",
-      "price": 6.31,
-      "change_pct": -1.41,
+      "price": 6.02,
+      "change_pct": -5.94,
       "price_history": [
         {
           "t": 1786050000,
@@ -62528,7 +62528,7 @@
       "backtest": {
         "n": 4,
         "win_rate": 25,
-        "avg_ret": -2.3,
+        "avg_ret": -5.2,
         "horizon": 10
       },
       "liquidity": "low",
@@ -62717,10 +62717,10 @@
     }
   ],
   "backtest": {
-    "trades": 598,
+    "trades": 585,
     "stocks": 77,
-    "win_rate": 38,
-    "avg_ret": -1.6,
+    "win_rate": 39,
+    "avg_ret": -1.3,
     "horizon": 10
   },
   "karne": {
