@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T05:59:30.781576+00:00",
+  "generated_at": "2026-12-15T01:04:28.800906+00:00",
   "macro": {
-    "usd_try": 51.2341,
-    "eur_try": 55.2747,
-    "gold_usd": 3727.5,
-    "sp500": 705.29,
-    "sp500_change_pct": 0.2544,
-    "bist100": 10775.95,
-    "bist100_change_pct": -0.3353,
+    "usd_try": 51.2369,
+    "eur_try": 55.0994,
+    "gold_usd": 3702.3,
+    "sp500": 697.43,
+    "sp500_change_pct": -1.1144,
+    "bist100": 10888.3,
+    "bist100_change_pct": 1.0426,
     "tr_interest_rate": 46.0
   },
   "stocks": [
@@ -62811,99 +62811,67 @@
     "90g": {
       "overall": {
         "h5": {
-          "n": 3263,
+          "n": 3227,
           "win_rate": 65,
-          "avg_ret": -2.23,
-          "avg_win": 5.15,
-          "avg_loss": -5.96
+          "avg_ret": -2.17,
+          "avg_win": 5.16,
+          "avg_loss": -5.9
         },
         "h10": {
-          "n": 3007,
+          "n": 2971,
           "win_rate": 70,
-          "avg_ret": -4.22,
-          "avg_win": 7.24,
-          "avg_loss": -8.94
+          "avg_ret": -4.12,
+          "avg_win": 7.27,
+          "avg_loss": -8.84
         }
       },
       "by_verdict": {
-        "strong_buy": {
-          "h5": {
-            "n": 1,
-            "win_rate": 0,
-            "avg_ret": -4.47,
-            "avg_win": null,
-            "avg_loss": -4.47
-          },
-          "h10": {
-            "n": 1,
-            "win_rate": 0,
-            "avg_ret": -6.93,
-            "avg_win": null,
-            "avg_loss": -6.93
-          }
-        },
         "hold": {
           "h5": {
-            "n": 1203,
-            "win_rate": 24,
-            "avg_ret": -3.2,
-            "avg_win": 3.83,
-            "avg_loss": -5.43
+            "n": 1162,
+            "win_rate": 23,
+            "avg_ret": -3.17,
+            "avg_win": 3.97,
+            "avg_loss": -5.34
           },
           "h10": {
-            "n": 1074,
+            "n": 1033,
             "win_rate": 17,
-            "avg_ret": -5.99,
-            "avg_win": 3.99,
-            "avg_loss": -8.09
-          }
-        },
-        "buy": {
-          "h5": {
-            "n": 8,
-            "win_rate": 0,
-            "avg_ret": -8.1,
-            "avg_win": null,
-            "avg_loss": -8.1
-          },
-          "h10": {
-            "n": 8,
-            "win_rate": 0,
-            "avg_ret": -12.72,
-            "avg_win": null,
-            "avg_loss": -12.72
+            "avg_ret": -5.93,
+            "avg_win": 4.03,
+            "avg_loss": -8.03
           }
         },
         "sell": {
           "h5": {
-            "n": 3078,
+            "n": 3052,
             "win_rate": 66,
-            "avg_ret": -2.28,
+            "avg_ret": -2.23,
             "avg_win": 5.22,
-            "avg_loss": -6.0
+            "avg_loss": -5.93
           },
           "h10": {
-            "n": 2825,
+            "n": 2799,
             "win_rate": 70,
-            "avg_ret": -4.17,
-            "avg_win": 7.37,
-            "avg_loss": -8.89
+            "avg_ret": -4.09,
+            "avg_win": 7.41,
+            "avg_loss": -8.8
           }
         },
         "strong_sell": {
           "h5": {
-            "n": 176,
+            "n": 175,
             "win_rate": 57,
-            "avg_ret": -1.11,
-            "avg_win": 4.3,
+            "avg_ret": -1.13,
+            "avg_win": 4.34,
             "avg_loss": -5.13
           },
           "h10": {
-            "n": 173,
+            "n": 172,
             "win_rate": 66,
-            "avg_ret": -4.59,
+            "avg_ret": -4.6,
             "avg_win": 5.32,
-            "avg_loss": -9.59
+            "avg_loss": -9.65
           }
         }
       },
