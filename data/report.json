@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T16:02:10.938539+00:00",
+  "generated_at": "2026-12-18T17:57:23.931693+00:00",
   "macro": {
     "usd_try": 51.3796,
     "eur_try": 55.0456,
-    "gold_usd": 3651.6,
-    "sp500": 724.73,
-    "sp500_change_pct": 0.7773,
+    "gold_usd": 3673.9,
+    "sp500": 725.49,
+    "sp500_change_pct": 0.883,
     "bist100": 11009.96,
     "bist100_change_pct": 1.088,
     "tr_interest_rate": 46.0
@@ -756,7 +756,7 @@
         "count": 0
       },
       "prev": {
-        "score": 59,
+        "score": 75,
         "verdict_key": "hold"
       },
       "rel_strength": 14.4,
@@ -1573,7 +1573,7 @@
         "count": 0
       },
       "prev": {
-        "score": 72,
+        "score": 75,
         "verdict_key": "hold"
       },
       "rel_strength": 4.8,
@@ -2390,7 +2390,7 @@
         "count": 0
       },
       "prev": {
-        "score": 58,
+        "score": 69,
         "verdict_key": "hold"
       },
       "rel_strength": 18.9,
@@ -4023,7 +4023,7 @@
         "count": 0
       },
       "prev": {
-        "score": 55,
+        "score": 67,
         "verdict_key": "hold"
       },
       "rel_strength": 6.3,
@@ -4839,7 +4839,7 @@
         "count": 1
       },
       "prev": {
-        "score": 57,
+        "score": 66,
         "verdict_key": "hold"
       },
       "rel_strength": -1.1,
@@ -5637,7 +5637,7 @@
           "h": 288.25,
           "l": 284.0,
           "c": 284.25,
-          "v": 1759796
+          "v": 1759039
         }
       ],
       "backtest": {
@@ -5647,7 +5647,7 @@
         "horizon": 10
       },
       "liquidity": "ok",
-      "turnover": 847780101,
+      "turnover": 847769342,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -5657,7 +5657,7 @@
         "count": 0
       },
       "prev": {
-        "score": 60,
+        "score": 64,
         "verdict_key": "hold"
       },
       "rel_strength": 0.9,
@@ -7287,7 +7287,7 @@
         "count": 0
       },
       "prev": {
-        "score": 47,
+        "score": 52,
         "verdict_key": "hold"
       },
       "rel_strength": 1.1,
@@ -8080,7 +8080,7 @@
           "h": 18.14,
           "l": 17.39,
           "c": 17.7,
-          "v": 22560822
+          "v": 22560821
         }
       ],
       "backtest": {
@@ -8090,7 +8090,7 @@
         "horizon": 10
       },
       "liquidity": "ok",
-      "turnover": 289812602,
+      "turnover": 289812601,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -8100,7 +8100,7 @@
         "count": 0
       },
       "prev": {
-        "score": 52,
+        "score": 51,
         "verdict_key": "hold"
       },
       "rel_strength": 11.3,
@@ -8912,7 +8912,7 @@
         "count": 1
       },
       "prev": {
-        "score": 49,
+        "score": 51,
         "verdict_key": "hold"
       },
       "rel_strength": 7.2,
@@ -9810,14 +9810,14 @@
         {
           "t": 1786914000,
           "o": 371.1311,
-          "h": 378.5389,
-          "l": 368.6618,
+          "h": 378.539,
+          "l": 368.6619,
           "c": 377.3043,
           "v": 9447817
         },
         {
           "t": 1787000400,
-          "o": 388.6629,
+          "o": 388.663,
           "h": 404.4663,
           "l": 388.1691,
           "c": 400.0216,
@@ -9858,9 +9858,9 @@
         {
           "t": 1787605200,
           "o": 407.6763,
-          "h": 412.3679,
+          "h": 412.368,
           "l": 404.7132,
-          "c": 412.3679,
+          "c": 412.368,
           "v": 8502633
         },
         {
@@ -9881,18 +9881,18 @@
         },
         {
           "t": 1787864400,
-          "o": 409.6517,
-          "h": 412.3679,
+          "o": 409.6518,
+          "h": 412.368,
           "l": 406.1948,
           "c": 410.3925,
           "v": 7640798
         },
         {
           "t": 1788123600,
-          "o": 410.6394,
+          "o": 410.6395,
           "h": 411.8741,
           "l": 396.5646,
-          "c": 400.5154,
+          "c": 400.5155,
           "v": 16366862
         },
         {
@@ -9924,7 +9924,7 @@
           "o": 408.4171,
           "h": 412.6149,
           "l": 406.4417,
-          "c": 410.6394,
+          "c": 410.6395,
           "v": 7977273
         },
         {
@@ -9978,9 +9978,9 @@
         {
           "t": 1789419600,
           "o": 423.7266,
-          "h": 426.1958,
-          "l": 410.6394,
-          "c": 410.6394,
+          "h": 426.1959,
+          "l": 410.6395,
+          "c": 410.6395,
           "v": 8206511
         },
         {
@@ -10537,7 +10537,7 @@
         "count": 0
       },
       "prev": {
-        "score": 61,
+        "score": 50,
         "verdict_key": "hold"
       },
       "rel_strength": 5.7,
@@ -12162,7 +12162,7 @@
         "count": 0
       },
       "prev": {
-        "score": 58,
+        "score": 48,
         "verdict_key": "hold"
       },
       "rel_strength": 5.2,
@@ -12974,8 +12974,8 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -0.4,
       "rel_adj": -1,
@@ -13787,8 +13787,8 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -10.6,
       "rel_adj": -3,
@@ -14600,7 +14600,7 @@
         "count": 0
       },
       "prev": {
-        "score": 47,
+        "score": 46,
         "verdict_key": "hold"
       },
       "rel_strength": -6.6,
@@ -15413,8 +15413,8 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
-        "verdict_key": "sell"
+        "score": 46,
+        "verdict_key": "hold"
       },
       "rel_strength": -15.4,
       "rel_adj": -3,
@@ -16226,8 +16226,8 @@
         "count": 0
       },
       "prev": {
-        "score": 41,
-        "verdict_key": "sell"
+        "score": 45,
+        "verdict_key": "hold"
       },
       "rel_strength": -14.9,
       "rel_adj": -3,
@@ -17019,7 +17019,7 @@
           "h": 67.9,
           "l": 66.5,
           "c": 66.95,
-          "v": 329174
+          "v": 329508
         }
       ],
       "backtest": {
@@ -17029,7 +17029,7 @@
         "horizon": 10
       },
       "liquidity": "ok",
-      "turnover": 14329493,
+      "turnover": 14330611,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -17852,8 +17852,8 @@
         "count": 0
       },
       "prev": {
-        "score": 46,
-        "verdict_key": "hold"
+        "score": 44,
+        "verdict_key": "sell"
       },
       "rel_strength": -0.7,
       "rel_adj": -1,
@@ -19478,8 +19478,8 @@
         "count": 9
       },
       "prev": {
-        "score": 46,
-        "verdict_key": "hold"
+        "score": 43,
+        "verdict_key": "sell"
       },
       "rel_strength": -3.3,
       "rel_adj": -1,
@@ -20291,7 +20291,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": 2.3,
@@ -21104,8 +21104,8 @@
         "count": 0
       },
       "prev": {
-        "score": 45,
-        "verdict_key": "hold"
+        "score": 43,
+        "verdict_key": "sell"
       },
       "rel_strength": -4.2,
       "rel_adj": -1,
@@ -21917,8 +21917,8 @@
         "count": 0
       },
       "prev": {
-        "score": 45,
-        "verdict_key": "hold"
+        "score": 43,
+        "verdict_key": "sell"
       },
       "rel_strength": -1.8,
       "rel_adj": -1,
@@ -22710,7 +22710,7 @@
           "h": 10.14,
           "l": 9.99,
           "c": 10.06,
-          "v": 199661
+          "v": 199374
         }
       ],
       "backtest": {
@@ -22720,7 +22720,7 @@
         "horizon": 10
       },
       "liquidity": "low",
-      "turnover": 3894655,
+      "turnover": 3894510,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -22730,7 +22730,7 @@
         "count": 0
       },
       "prev": {
-        "score": 44,
+        "score": 43,
         "verdict_key": "sell"
       },
       "rel_strength": -3.2,
@@ -24356,7 +24356,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -9.6,
@@ -25146,7 +25146,7 @@
         {
           "t": 1797541200,
           "o": 151.5,
-          "h": 154.0,
+          "h": 153.9,
           "l": 151.0,
           "c": 151.7,
           "v": 150156
@@ -25218,7 +25218,7 @@
         "rr": 11.24,
         "support": 150.5,
         "resistance": 176.2,
-        "atr": 3.94
+        "atr": 3.93
       },
       "signal": {
         "action": "SAT",
@@ -25982,7 +25982,7 @@
         "count": 0
       },
       "prev": {
-        "score": 33,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -6.7,
@@ -26775,7 +26775,7 @@
           "h": 58.65,
           "l": 57.5,
           "c": 57.5,
-          "v": 4804429
+          "v": 4804427
         }
       ],
       "backtest": {
@@ -26785,7 +26785,7 @@
         "horizon": 10
       },
       "liquidity": "ok",
-      "turnover": 209372032,
+      "turnover": 209372026,
       "next_earnings": null,
       "news": {
         "adjustment": 2,
@@ -26795,7 +26795,7 @@
         "count": 3
       },
       "prev": {
-        "score": 43,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -12.7,
@@ -27608,7 +27608,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -8.6,
@@ -29234,7 +29234,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 41,
         "verdict_key": "sell"
       },
       "rel_strength": -17.6,
@@ -30047,7 +30047,7 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -14.8,
@@ -30860,8 +30860,8 @@
         "count": 0
       },
       "prev": {
-        "score": 46,
-        "verdict_key": "hold"
+        "score": 40,
+        "verdict_key": "sell"
       },
       "rel_strength": -3.1,
       "rel_adj": -1,
@@ -31673,7 +31673,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 40,
         "verdict_key": "sell"
       },
       "rel_strength": -6.2,
@@ -34112,7 +34112,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": 1.5,
@@ -35738,7 +35738,7 @@
         "count": 2
       },
       "prev": {
-        "score": 41,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -4.3,
@@ -36551,7 +36551,7 @@
         "count": 0
       },
       "prev": {
-        "score": 42,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -8.9,
@@ -37364,7 +37364,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -15.1,
@@ -38177,7 +38177,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 39,
         "verdict_key": "sell"
       },
       "rel_strength": -13.7,
@@ -39803,7 +39803,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -9.5,
@@ -40616,8 +40616,8 @@
         "count": 0
       },
       "prev": {
-        "score": 50,
-        "verdict_key": "hold"
+        "score": 38,
+        "verdict_key": "sell"
       },
       "rel_strength": -0.1,
       "rel_adj": -1,
@@ -41429,7 +41429,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -11.5,
@@ -43055,7 +43055,7 @@
         "count": 0
       },
       "prev": {
-        "score": 43,
+        "score": 38,
         "verdict_key": "sell"
       },
       "rel_strength": -3.6,
@@ -43868,7 +43868,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -17.8,
@@ -44681,7 +44681,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": -3.8,
@@ -45494,7 +45494,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 37,
         "verdict_key": "sell"
       },
       "rel_strength": 1.7,
@@ -47933,7 +47933,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 36,
         "verdict_key": "sell"
       },
       "rel_strength": -8.7,
@@ -48746,8 +48746,8 @@
         "count": 2
       },
       "prev": {
-        "score": 31,
-        "verdict_key": "strong_sell"
+        "score": 36,
+        "verdict_key": "sell"
       },
       "rel_strength": -20.1,
       "rel_adj": -3,
@@ -49559,7 +49559,7 @@
         "count": 0
       },
       "prev": {
-        "score": 37,
+        "score": 36,
         "verdict_key": "sell"
       },
       "rel_strength": -7.7,
@@ -51185,7 +51185,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -16.6,
@@ -51978,7 +51978,7 @@
           "h": 13.0,
           "l": 12.83,
           "c": 12.85,
-          "v": 49204
+          "v": 48312
         }
       ],
       "backtest": {
@@ -51988,7 +51988,7 @@
         "horizon": 10
       },
       "liquidity": "low",
-      "turnover": 1891943,
+      "turnover": 1891370,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -52811,7 +52811,7 @@
         "count": 0
       },
       "prev": {
-        "score": 44,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -11.1,
@@ -54437,7 +54437,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -4.2,
@@ -55250,7 +55250,7 @@
         "count": 0
       },
       "prev": {
-        "score": 36,
+        "score": 35,
         "verdict_key": "sell"
       },
       "rel_strength": -8.4,
@@ -56876,7 +56876,7 @@
         "count": 0
       },
       "prev": {
-        "score": 35,
+        "score": 34,
         "verdict_key": "sell"
       },
       "rel_strength": -25.1,
@@ -57689,7 +57689,7 @@
         "count": 0
       },
       "prev": {
-        "score": 38,
+        "score": 34,
         "verdict_key": "sell"
       },
       "rel_strength": -5.7,
@@ -58502,7 +58502,7 @@
         "count": 0
       },
       "prev": {
-        "score": 40,
+        "score": 34,
         "verdict_key": "sell"
       },
       "rel_strength": -8.1,
@@ -59315,7 +59315,7 @@
         "count": 0
       },
       "prev": {
-        "score": 34,
+        "score": 33,
         "verdict_key": "sell"
       },
       "rel_strength": -30.1,
@@ -60941,7 +60941,7 @@
         "count": 0
       },
       "prev": {
-        "score": 39,
+        "score": 32,
         "verdict_key": "sell"
       },
       "rel_strength": -10.1,
@@ -62547,7 +62547,7 @@
           "h": 139.6,
           "l": 135.1,
           "c": 138.5,
-          "v": 282283
+          "v": 281813
         }
       ],
       "backtest": {
@@ -62557,7 +62557,7 @@
         "horizon": 10
       },
       "liquidity": "ok",
-      "turnover": 45867037,
+      "turnover": 45863782,
       "next_earnings": null,
       "news": {
         "adjustment": 0,
@@ -62567,7 +62567,7 @@
         "count": 0
       },
       "prev": {
-        "score": 28,
+        "score": 30,
         "verdict_key": "strong_sell"
       },
       "rel_strength": -5.4,
