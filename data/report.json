@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T19:25:20.683545+00:00",
+  "generated_at": "2026-12-23T20:59:15.501494+00:00",
   "macro": {
     "usd_try": 51.4833,
     "eur_try": 55.0977,
-    "gold_usd": 3621.8,
-    "sp500": 732.5,
-    "sp500_change_pct": 0.5215,
+    "gold_usd": 3631.2,
+    "sp500": 734.26,
+    "sp500_change_pct": 0.763,
     "bist100": 10949.43,
     "bist100_change_pct": 0.1815,
     "tr_interest_rate": 46.0
